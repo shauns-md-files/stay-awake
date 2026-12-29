@@ -1,0 +1,2 @@
+# cmd.exe needs Windows line endings, so store this file exactly as it is
+*.cmd -text
